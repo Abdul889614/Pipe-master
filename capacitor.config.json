@@ -1,0 +1,17 @@
+{
+  "appId": "com.pipemaster.game",
+  "appName": "Pipe Master",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#122142",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#122142",
+      "showSpinner": false
+    }
+  }
+}
